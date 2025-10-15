@@ -1,0 +1,169 @@
+ *{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+ }
+ 
+.container{
+    background-color: rgb(247, 244, 244);
+  height: 70px;
+  width: 100%;
+  display: flex;
+ align-items: center;
+ justify-content: space-between;
+
+}
+ .navbar {
+    display: flex;
+
+
+}
+.logo{
+    height: 70px;
+}
+
+.bottom-menu a{
+    text-decoration: none;
+    margin-left: 150px;
+    border: 2px ;
+    color: rgb(26, 24, 24);
+}
+.bottom-menu a:hover{
+    color: rgb(182, 35, 35);}
+.user{
+    display: flex;
+    align-items: center;
+   justify-content: center;
+    margin-right: 100px;
+    color: rgb(49, 137, 189);
+    background-color: rgb(175, 233, 233);
+    height: 60px;
+    width: 120px;
+    border-radius: 10px;  
+}
+.user:hover{
+      background-color: rgb(192, 137, 178);
+    color: rgb(175, 26, 26);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(47,167,255,0.25);
+
+}
+ 
+.hero{
+    margin: 0 auto;
+    padding: 80px 40px;
+    display: flex;
+    text-align: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+
+.slogun{
+    flex: 0 1 56%;
+}
+.slogun1{
+    color: rgb(184, 173, 157);
+    line-height:1.1;
+    font: 70px bold;
+    
+}
+
+ 
+ 
+ 
+.slogun2{
+    color: rgb(24, 155, 207);
+    padding: 10px;
+    font-size: 2rem;
+       display:inline-block;
+}
+.slogun p{
+    padding-bottom: 15px;
+    color: rgb(78, 84, 90);
+    line-height: 27px;
+    font-size: 1.5rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.button{
+    margin-top: 32px;
+}
+.btn-r{
+    background-color:rgb(24, 155, 207);
+    color: aliceblue;
+    border-radius: 15px;
+    border: 0;
+    display: inline-block;
+    padding: 18px 40px;
+    text-decoration: none;
+    transition: box-shadow 0.3s ease-in transform 0.2s ease;
+}
+
+.btn-r:hover{
+      background-color:rgb(50, 118, 141);
+    color: aliceblue;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(47,167,255,0.25);
+
+}
+
+.hero-right{
+    flex:0 1 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+ .hero-image{
+    width: 450px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(47,167,255,0.25);
+ }
+
+ @media(max-width:768px){
+    .container{
+        
+        align-items: flex-start;
+    }
+    .navbar{
+        display: none;
+    }
+    .user{
+    margin-right:130px;
+    margin-top: 20px;  
+   font-size: 10px;
+    height: 30px;
+    width: 60px;
+    border-radius: 5px; 
+}
+ 
+.slogun{
+    flex: 1 1 100%;
+}
+    .slogun1{
+    font: 30px bold;
+}
+.slogun p{
+    padding-bottom: 15px;
+    line-height: 15px;
+    font-size: 0.8rem;
+}
+
+.button{
+    margin-top: 2px;
+}
+.btn-r{
+     padding: 10px 16px;
+     font-size: 12px;
+}
+    .slogun2{
+    font-size: 0.9rem;       
+}
+.hero-right{
+    flex: 1 1 100%;     
+}
+     .hero-image{
+        width:95%;
+     }
+ }
